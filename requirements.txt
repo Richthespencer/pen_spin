@@ -1,0 +1,8 @@
+numpy==2.2.6
+mujoco==3.15.0
+torch>=2.4.0
+matplotlib>=3.8.0
+pillow>=10.0.0
+# Optional (for GPU-parallel training on NVIDIA CUDA GPUs):
+# mujoco-warp==3.15.0
+# warp-lang>=1.17.0
