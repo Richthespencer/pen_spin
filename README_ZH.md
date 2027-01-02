@@ -6,9 +6,10 @@
 
 在 MuJoCo 物理仿真中，灵巧手从摊平静止状态出发，接住从高空随机落下的笔，并在一条连续 12 秒的序列中按指令无缝切换执行三项动作：**水平高速顺转**、**21° 立锥旋转**、**离手腾空旋转抛接**。
 
-![三招花式转笔关键帧海报](assets/freestyle_3skill_keyframes.png)
+![三招花式转笔动态演示](assets/freestyle_3skill_demo.gif)
 
-- **60 帧高清演示视频（含 0.33× 空中抛接慢动作回放）：** [`assets/freestyle_3skill_demo.mp4`](assets/freestyle_3skill_demo.mp4)
+- **1280×720 @ 60fps 完整高清视频（含 0.33× 空中抛接慢动作回放）：** [`assets/freestyle_3skill_demo.mp4`](assets/freestyle_3skill_demo.mp4)
+- **六格关键帧静态拆解海报：** [`assets/freestyle_3skill_keyframes.png`](assets/freestyle_3skill_keyframes.png)
 - **实时 3D 交互窗口与控制面板：** 运行 `mjpython src/interactive_freestyle.py`，可实时切换三项招式、调节慢动作速度或修改笔的物理参数。
 - **中文图文实验报告：** 本地浏览器直接打开 [`docs/report.html`](docs/report.html)。
 
@@ -179,6 +180,7 @@ pen_spin/
 ├── requirements.txt
 ├── assets/
 │   ├── scene.npz                          # Unitree Dex5-S 编译场景（含 16.0mm 与 17.6mm 笔）
+│   ├── freestyle_3skill_demo.gif          # README 动态演示 GIF（13.3s，680x383 @ 15fps）
 │   ├── freestyle_3skill_demo.mp4          # 1280x720 @ 60fps 三招连转演示视频（含 0.33x 慢放）
 │   ├── freestyle_3skill_keyframes.png     # 六格三招关键帧拆解海报
 │   ├── freestyle_3skill_curves.png        # 三招统一融合训练曲线

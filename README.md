@@ -6,9 +6,10 @@
 
 Starting from a flat, motionless palm under randomized free-fall pen drops in MuJoCo, a **single unified neural policy** learns to catch the pen and execute three distinct skills on command within one continuous 12-second sequence: **Horizontal Spin**, **21° Conical Spin**, and **Mid-Air Spinning Toss & Re-Catch**.
 
-![Unified 3-Skill Dexterous Pen Spinning Keyframes](assets/freestyle_3skill_keyframes.png)
+![Unified 3-Skill Dexterous Pen Spinning Demo](assets/freestyle_3skill_demo.gif)
 
-- **60 FPS Studio Demo Video (with 0.33× slow-motion aerial replay):** [`assets/freestyle_3skill_demo.mp4`](assets/freestyle_3skill_demo.mp4)
+- **Full 1280×720 @ 60 FPS Video (with 0.33× slow-motion aerial replay):** [`assets/freestyle_3skill_demo.mp4`](assets/freestyle_3skill_demo.mp4)
+- **6-Frame Keyframe Storyboard:** [`assets/freestyle_3skill_keyframes.png`](assets/freestyle_3skill_keyframes.png)
 - **Interactive 3D Viewer & Live Control Deck:** Run `mjpython src/interactive_freestyle.py` to switch tricks, adjust playback speed, or test custom pen parameters in real time.
 - **Visual Experiment Report (Chinese):** Open [`docs/report.html`](docs/report.html) locally in any browser.
 
@@ -179,6 +180,7 @@ pen_spin/
 ├── requirements.txt
 ├── assets/
 │   ├── scene.npz                          # Compiled Unitree Dex5-S scenes (16.0mm & 17.6mm pens)
+│   ├── freestyle_3skill_demo.gif          # Animated 3-skill combo GIF (13.3s, 680x383 @ 15fps)
 │   ├── freestyle_3skill_demo.mp4          # 1280x720 @ 60fps 3-skill combo demo + 0.33x slow-mo
 │   ├── freestyle_3skill_keyframes.png     # 6-frame 3-skill keyframe storyboard
 │   ├── freestyle_3skill_curves.png        # Unified 3-skill training curves
